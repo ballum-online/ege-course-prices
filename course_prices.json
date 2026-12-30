@@ -1,7 +1,7 @@
 {
   "publisher": "БАЛЛУМ",
   "catalog": "https://ballumonline.ru/ege/kursy",
-  "generated_at": "2026-12-29T21:55:48.095Z",
+  "generated_at": "2026-12-30T12:56:00.603Z",
   "offers_count": 69,
   "note": "Цены предложений могут отличаться в зависимости от акций, пакетов и способа оплаты. Сравнивайте суммы только с одинаковым price_unit: month — за месяц, installment — платёж по рассрочке, block — за учебный блок.",
   "offers": [
@@ -15,9 +15,9 @@
       "duration": "Уточнить у школы",
       "format": "Онлайн-занятия",
       "source_url": "https://sotkaonline.ru/ege/11class/russkii-yazik",
-      "price_status": "Автопроверка: 30.12.2026, 00:34 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:30 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:34:43.378433+00:00"
+      "automatic_check_at": "2026-12-30T09:30:55.104434+00:00"
     },
     {
       "subject": "Русский язык",
@@ -29,9 +29,9 @@
       "duration": "Январь — июль",
       "format": "Теория и практика, от 12 занятий в месяц",
       "source_url": "https://umschool.net/courses/",
-      "price_status": "Автопроверка: 30.12.2026, 00:34 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:34:52.298755+00:00"
+      "automatic_check_at": "2026-12-30T09:31:04.057836+00:00"
     },
     {
       "subject": "Русский язык",
@@ -43,9 +43,9 @@
       "duration": "Полугодовой курс, 5 месяцев, старт 11 января",
       "format": "Вебинары онлайн и в записи, практика: проверка помощника и ИИ-эксперта.",
       "source_url": "https://100points.ru/course/russian-ege-polurusskii-s-mashei-ptipcei/",
-      "price_status": "Полная цена проверена вручную: 29.12.2026. Автопроверка: 30.12.2026, 00:34 МСК",
+      "price_status": "Полная цена проверена вручную: 29.12.2026. Автопроверка: 30.12.2026, 12:30 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:34:48.006841+00:00"
+      "automatic_check_at": "2026-12-30T09:30:59.776317+00:00"
     },
     {
       "subject": "Русский язык",
@@ -85,9 +85,9 @@
       "duration": "6 месяцев",
       "format": "Онлайн-уроки, записи, пробники и чат.",
       "source_url": "https://maximumtest.ru/easy",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:04.945794+00:00"
+      "automatic_check_at": "2026-12-30T09:31:16.687178+00:00"
     },
     {
       "subject": "Русский язык",
@@ -99,9 +99,9 @@
       "duration": "6 месяцев",
       "format": "Обучение с личным тьютором и проверкой домашних работ.",
       "source_url": "https://maximumtest.ru/easy",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:04.945794+00:00"
+      "automatic_check_at": "2026-12-30T09:31:16.687178+00:00"
     },
     {
       "subject": "Русский язык",
@@ -155,9 +155,9 @@
       "duration": "9 месяцев в полной программе",
       "format": "Группы 3–7 человек, 9 занятий в месяц, проверка ДЗ преподавателем.",
       "source_url": "https://godege.ru/onlayn-ege",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:07.406677+00:00"
+      "automatic_check_at": "2026-12-30T09:31:19.156656+00:00"
     },
     {
       "subject": "Русский язык",
@@ -169,9 +169,9 @@
       "duration": "Подготовка к ЕГЭ-2027",
       "format": "Занятия, проверка домашних заданий и пробники.",
       "source_url": "https://egeturbo.ru/rus",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:09.795096+00:00"
+      "automatic_check_at": "2026-12-30T09:31:21.478139+00:00"
     },
     {
       "subject": "Русский язык",
@@ -183,9 +183,9 @@
       "duration": "Подготовка к ЕГЭ-2027",
       "format": "Дополнительная обратная связь и задания от куратора.",
       "source_url": "https://egeturbo.ru/rus",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:09.795096+00:00"
+      "automatic_check_at": "2026-12-30T09:31:21.478139+00:00"
     },
     {
       "subject": "Русский язык",
@@ -197,9 +197,9 @@
       "duration": "Подготовка к ЕГЭ-2027",
       "format": "Расширенное сопровождение и ежемесячные зачёты.",
       "source_url": "https://egeturbo.ru/rus",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:09.795096+00:00"
+      "automatic_check_at": "2026-12-30T09:31:21.478139+00:00"
     },
     {
       "subject": "Русский язык",
@@ -211,9 +211,9 @@
       "duration": "Рассрочка до 6 платежей, занятия до мая",
       "format": "Онлайн-уроки, записи, тьютор и проверка домашних заданий.",
       "source_url": "https://tochka-school.ru/starshaya-shkola/russkiy-yazyk-podgotovka-k-ege-s-evgeniyey-konstantinovoy",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:14.679523+00:00"
+      "automatic_check_at": "2026-12-30T09:31:26.365976+00:00"
     },
     {
       "subject": "Русский язык",
@@ -225,9 +225,9 @@
       "duration": "Рассрочка до 6 платежей",
       "format": "Записи занятий и учебные материалы.",
       "source_url": "https://tochka-school.ru/starshaya-shkola/russkiy-yazyk-podgotovka-k-ege-s-evgeniyey-konstantinovoy",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:14.679523+00:00"
+      "automatic_check_at": "2026-12-30T09:31:26.365976+00:00"
     },
     {
       "subject": "Профильная математика",
@@ -239,9 +239,9 @@
       "duration": "Уточнить у школы",
       "format": "Онлайн-занятия",
       "source_url": "https://sotkaonline.ru/ege/11class/matematika",
-      "price_status": "Автопроверка: 30.12.2026, 00:34 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:30 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:34:45.682726+00:00"
+      "automatic_check_at": "2026-12-30T09:30:57.457210+00:00"
     },
     {
       "subject": "Профильная математика",
@@ -253,9 +253,9 @@
       "duration": "Январь — июль",
       "format": "Теория и практика, от 20 занятий в месяц",
       "source_url": "https://umschool.net/courses/",
-      "price_status": "Автопроверка: 30.12.2026, 00:34 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:34:52.298755+00:00"
+      "automatic_check_at": "2026-12-30T09:31:04.057836+00:00"
     },
     {
       "subject": "Профильная математика",
@@ -267,9 +267,9 @@
       "duration": "Полугодовой курс, 5 месяцев, старт 11 января",
       "format": "Вебинары онлайн и в записи, практика: проверка помощника и ИИ-эксперта.",
       "source_url": "https://100points.ru/course/math-ege-pol-ilicha-s-ilichom/",
-      "price_status": "Полная цена проверена вручную: 29.12.2026. Автопроверка: 30.12.2026, 00:34 МСК",
+      "price_status": "Полная цена проверена вручную: 29.12.2026. Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:34:50.192824+00:00"
+      "automatic_check_at": "2026-12-30T09:31:01.953761+00:00"
     },
     {
       "subject": "Профильная математика",
@@ -309,9 +309,9 @@
       "duration": "6 месяцев",
       "format": "Онлайн-уроки, записи, пробники и чат.",
       "source_url": "https://maximumtest.ru/easy",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:04.945794+00:00"
+      "automatic_check_at": "2026-12-30T09:31:16.687178+00:00"
     },
     {
       "subject": "Профильная математика",
@@ -323,9 +323,9 @@
       "duration": "6 месяцев",
       "format": "Обучение с личным тьютором и проверкой домашних работ.",
       "source_url": "https://maximumtest.ru/easy",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:04.945794+00:00"
+      "automatic_check_at": "2026-12-30T09:31:16.687178+00:00"
     },
     {
       "subject": "Профильная математика",
@@ -365,9 +365,9 @@
       "duration": "9 месяцев в полной программе",
       "format": "Группы 3–7 человек, 9 занятий в месяц, проверка ДЗ преподавателем.",
       "source_url": "https://godege.ru/onlayn-ege",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:07.406677+00:00"
+      "automatic_check_at": "2026-12-30T09:31:19.156656+00:00"
     },
     {
       "subject": "Профильная математика",
@@ -379,9 +379,9 @@
       "duration": "Рассрочка до 6 платежей, занятия до мая",
       "format": "Онлайн-уроки, записи, тьютор и проверка домашних заданий.",
       "source_url": "https://tochka-school.ru/starshaya-shkola/matematika-podgotovka-k-ege-standart-s-aleksandrom-stryukovym",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:18.587023+00:00"
+      "automatic_check_at": "2026-12-30T09:31:30.252272+00:00"
     },
     {
       "subject": "Профильная математика",
@@ -393,9 +393,9 @@
       "duration": "Рассрочка до 6 платежей",
       "format": "Записи занятий и учебные материалы.",
       "source_url": "https://tochka-school.ru/starshaya-shkola/matematika-podgotovka-k-ege-standart-s-aleksandrom-stryukovym",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:18.587023+00:00"
+      "automatic_check_at": "2026-12-30T09:31:30.252272+00:00"
     },
     {
       "subject": "Информатика",
@@ -407,9 +407,9 @@
       "duration": "Январь — июль",
       "format": "Теория и практика, от 32 занятий в месяц",
       "source_url": "https://umschool.net/ege/computer-science-11-class-viktoriya-lanskaya-10975/",
-      "price_status": "Автопроверка: 30.12.2026, 00:34 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:30 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:34:34.382305+00:00"
+      "automatic_check_at": "2026-12-30T09:30:44.366460+00:00"
     },
     {
       "subject": "Информатика",
@@ -421,9 +421,9 @@
       "duration": "Полугодовой курс, 5 месяцев, старт 12 января",
       "format": "Вебинары онлайн и в записи, практика: автоматическая проверка платформы.",
       "source_url": "https://100points.ru/course/informatics-ege-matrica-85-s-artemom-imaevym/",
-      "price_status": "Полная цена проверена вручную: 29.12.2026. Автопроверка: 30.12.2026, 00:34 МСК",
+      "price_status": "Полная цена проверена вручную: 29.12.2026. Автопроверка: 30.12.2026, 12:30 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:34:39.079026+00:00"
+      "automatic_check_at": "2026-12-30T09:30:49.160038+00:00"
     },
     {
       "subject": "Информатика",
@@ -435,9 +435,9 @@
       "duration": "Уточнить срок выбранного потока",
       "format": "Уроки и автоматическая проверка заданий.",
       "source_url": "https://partaonline.ru/ege/informatika",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:00.670353+00:00"
+      "automatic_check_at": "2026-12-30T09:31:12.444058+00:00"
     },
     {
       "subject": "Информатика",
@@ -449,9 +449,9 @@
       "duration": "Уточнить срок выбранного потока",
       "format": "Проверка заданий и личный куратор.",
       "source_url": "https://partaonline.ru/ege/informatika",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:00.670353+00:00"
+      "automatic_check_at": "2026-12-30T09:31:12.444058+00:00"
     },
     {
       "subject": "Информатика",
@@ -463,9 +463,9 @@
       "duration": "Уточнить срок выбранного потока",
       "format": "Индивидуальные разборы и поддержка наставника.",
       "source_url": "https://partaonline.ru/ege/informatika",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:00.670353+00:00"
+      "automatic_check_at": "2026-12-30T09:31:12.444058+00:00"
     },
     {
       "subject": "Информатика",
@@ -505,9 +505,9 @@
       "duration": "9 месяцев в полной программе",
       "format": "Группы 3–7 человек, 9 занятий в месяц, проверка ДЗ преподавателем.",
       "source_url": "https://godege.ru/onlayn-ege",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:07.406677+00:00"
+      "automatic_check_at": "2026-12-30T09:31:19.156656+00:00"
     },
     {
       "subject": "Информатика",
@@ -519,9 +519,9 @@
       "duration": "Подготовка к ЕГЭ-2027",
       "format": "Занятия, проверка домашних заданий и пробники.",
       "source_url": "https://egeturbo.ru/inf",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:12.207639+00:00"
+      "automatic_check_at": "2026-12-30T09:31:23.974569+00:00"
     },
     {
       "subject": "Информатика",
@@ -533,9 +533,9 @@
       "duration": "Подготовка к ЕГЭ-2027",
       "format": "Дополнительная обратная связь и задания от куратора.",
       "source_url": "https://egeturbo.ru/inf",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:12.207639+00:00"
+      "automatic_check_at": "2026-12-30T09:31:23.974569+00:00"
     },
     {
       "subject": "Информатика",
@@ -547,9 +547,9 @@
       "duration": "Подготовка к ЕГЭ-2027",
       "format": "Расширенное сопровождение и ежемесячные зачёты.",
       "source_url": "https://egeturbo.ru/inf",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:12.207639+00:00"
+      "automatic_check_at": "2026-12-30T09:31:23.974569+00:00"
     },
     {
       "subject": "Обществознание",
@@ -561,9 +561,9 @@
       "duration": "Январь — июль",
       "format": "Теория и практика, от 24 занятий в месяц",
       "source_url": "https://umschool.net/ege/social-science-11-class-nastya-malova-10983/",
-      "price_status": "Автопроверка: 30.12.2026, 00:34 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:30 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:34:36.784968+00:00"
+      "automatic_check_at": "2026-12-30T09:30:46.849566+00:00"
     },
     {
       "subject": "Обществознание",
@@ -575,9 +575,9 @@
       "duration": "Полугодовой курс, 5 месяцев, старт 11 января",
       "format": "Вебинары онлайн и в записи, практика: проверка помощника и ИИ-эксперта.",
       "source_url": "https://100points.ru/course/social-studies-ege-krash-s-valentinychem/",
-      "price_status": "Полная цена проверена вручную: 29.12.2026. Автопроверка: 30.12.2026, 00:34 МСК",
+      "price_status": "Полная цена проверена вручную: 29.12.2026. Автопроверка: 30.12.2026, 12:30 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:34:41.205705+00:00"
+      "automatic_check_at": "2026-12-30T09:30:52.053552+00:00"
     },
     {
       "subject": "Обществознание",
@@ -589,9 +589,9 @@
       "duration": "Уточнить срок выбранного потока",
       "format": "Уроки и автоматическая проверка заданий.",
       "source_url": "https://partaonline.ru/ege/obshchestvoznanie",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:02.829689+00:00"
+      "automatic_check_at": "2026-12-30T09:31:14.583774+00:00"
     },
     {
       "subject": "Обществознание",
@@ -603,9 +603,9 @@
       "duration": "Уточнить срок выбранного потока",
       "format": "Проверка заданий и личный куратор.",
       "source_url": "https://partaonline.ru/ege/obshchestvoznanie",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:02.829689+00:00"
+      "automatic_check_at": "2026-12-30T09:31:14.583774+00:00"
     },
     {
       "subject": "Обществознание",
@@ -617,9 +617,9 @@
       "duration": "Уточнить срок выбранного потока",
       "format": "Индивидуальные разборы и поддержка наставника.",
       "source_url": "https://partaonline.ru/ege/obshchestvoznanie",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:02.829689+00:00"
+      "automatic_check_at": "2026-12-30T09:31:14.583774+00:00"
     },
     {
       "subject": "Обществознание",
@@ -659,9 +659,9 @@
       "duration": "9 месяцев в полной программе",
       "format": "Группы 3–7 человек, 9 занятий в месяц, проверка ДЗ преподавателем.",
       "source_url": "https://godege.ru/onlayn-ege",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:07.406677+00:00"
+      "automatic_check_at": "2026-12-30T09:31:19.156656+00:00"
     },
     {
       "subject": "Обществознание",
@@ -673,9 +673,9 @@
       "duration": "Рассрочка до 6 платежей, занятия до мая",
       "format": "Онлайн-уроки, записи, тьютор и проверка домашних заданий.",
       "source_url": "https://tochka-school.ru/starshaya-shkola/obschestvoznaniye-podgotovka-k-ege-s-ekaterinoy-goroshenkinoy",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:22.389254+00:00"
+      "automatic_check_at": "2026-12-30T09:31:33.983279+00:00"
     },
     {
       "subject": "Обществознание",
@@ -687,9 +687,9 @@
       "duration": "Рассрочка до 6 платежей",
       "format": "Записи занятий и учебные материалы.",
       "source_url": "https://tochka-school.ru/starshaya-shkola/obschestvoznaniye-podgotovka-k-ege-s-ekaterinoy-goroshenkinoy",
-      "price_status": "Автопроверка: 30.12.2026, 00:35 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:35:22.389254+00:00"
+      "automatic_check_at": "2026-12-30T09:31:33.983279+00:00"
     },
     {
       "subject": "Базовая математика",
@@ -701,9 +701,9 @@
       "duration": "Январь — июль",
       "format": "Теория и практика, от 17 занятий в месяц. Старт 15 января. Условия акции и состав пакета уточняйте у школы.",
       "source_url": "https://umschool.net/courses/",
-      "price_status": "Автопроверка: 30.12.2026, 00:34 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:34:52.298755+00:00"
+      "automatic_check_at": "2026-12-30T09:31:04.057836+00:00"
     },
     {
       "subject": "Базовая математика",
@@ -729,9 +729,9 @@
       "duration": "Январь — июль",
       "format": "Теория и практика, от 22 занятий в месяц. Старт 15 января. Условия акции и состав пакета уточняйте у школы.",
       "source_url": "https://umschool.net/courses/",
-      "price_status": "Автопроверка: 30.12.2026, 00:34 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:34:52.298755+00:00"
+      "automatic_check_at": "2026-12-30T09:31:04.057836+00:00"
     },
     {
       "subject": "Биология",
@@ -771,9 +771,9 @@
       "duration": "Январь — июль",
       "format": "Теория и практика, от 15 занятий в месяц. Старт 15 января. Условия акции и состав пакета уточняйте у школы.",
       "source_url": "https://umschool.net/courses/",
-      "price_status": "Автопроверка: 30.12.2026, 00:34 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:34:52.298755+00:00"
+      "automatic_check_at": "2026-12-30T09:31:04.057836+00:00"
     },
     {
       "subject": "Физика",
@@ -813,9 +813,9 @@
       "duration": "Январь — июль",
       "format": "Теория и практика, от 35 занятий в месяц. Старт 15 января. Условия акции и состав пакета уточняйте у школы.",
       "source_url": "https://umschool.net/courses/",
-      "price_status": "Автопроверка: 30.12.2026, 00:34 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:34:52.298755+00:00"
+      "automatic_check_at": "2026-12-30T09:31:04.057836+00:00"
     },
     {
       "subject": "Химия",
@@ -869,9 +869,9 @@
       "duration": "Январь — июль",
       "format": "Теория и практика, от 21 занятий в месяц. Старт 15 января. Условия акции и состав пакета уточняйте у школы.",
       "source_url": "https://umschool.net/courses/",
-      "price_status": "Автопроверка: 30.12.2026, 00:34 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:34:52.298755+00:00"
+      "automatic_check_at": "2026-12-30T09:31:04.057836+00:00"
     },
     {
       "subject": "Английский язык",
@@ -897,9 +897,9 @@
       "duration": "Январь — июль",
       "format": "Теория и практика, от 14 занятий в месяц. Старт 15 января. Условия акции и состав пакета уточняйте у школы.",
       "source_url": "https://umschool.net/courses/2/",
-      "price_status": "Автопроверка: 30.12.2026, 00:34 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:34:54.478442+00:00"
+      "automatic_check_at": "2026-12-30T09:31:06.252726+00:00"
     },
     {
       "subject": "История",
@@ -939,9 +939,9 @@
       "duration": "Январь — июль",
       "format": "Теория и практика, от 17 занятий в месяц. Старт 15 января. Условия акции и состав пакета уточняйте у школы.",
       "source_url": "https://umschool.net/courses/2/",
-      "price_status": "Автопроверка: 30.12.2026, 00:34 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:34:54.478442+00:00"
+      "automatic_check_at": "2026-12-30T09:31:06.252726+00:00"
     },
     {
       "subject": "Литература",
@@ -967,9 +967,9 @@
       "duration": "Январь — июль",
       "format": "Теория и практика, от 14 занятий в месяц. Старт 15 января. Условия акции и состав пакета уточняйте у школы.",
       "source_url": "https://umschool.net/courses/2/",
-      "price_status": "Автопроверка: 30.12.2026, 00:34 МСК",
+      "price_status": "Автопроверка: 30.12.2026, 12:31 МСК",
       "recent_automatic_check": true,
-      "automatic_check_at": "2026-12-29T21:34:54.478442+00:00"
+      "automatic_check_at": "2026-12-30T09:31:06.252726+00:00"
     }
   ]
 }
